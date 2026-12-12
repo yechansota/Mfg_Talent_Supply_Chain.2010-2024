@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+type: software
+title: "Manufacturing Talent Supply Chain at Risk: Workforce Aging, Replacement Dynamics, and Talent Competition in the U.S. Southeast Manufacturing Sector (2010-2024)"
+abstract: "An analysis of workforce aging, replacement dynamics and talent competition in U.S. Southeast manufacturing, using federal public data from 2010 to 2024."
+authors:
+  - family-names: Kim
+    given-names: Yechan
+    alias: Sean Kim
+repository-code: "https://github.com/yechansota/Mfg_Talent_Supply_Chain.2010-2024."
+keywords:
+  - workforce aging
+  - talent supply chain
+  - manufacturing
+  - U.S. Southeast
