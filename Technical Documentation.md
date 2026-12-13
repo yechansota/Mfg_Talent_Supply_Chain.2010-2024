@@ -6,6 +6,8 @@
 **Last Updated**: February 2024  
 **Author**: Sean Kim
 
+> **Note (December 2026).** This document describes Version 1. Several Version 1 figures were later found to be wrong and are superseded by the README (Version 2): the 4.4% and 6.6% exit rates, the 11% annual separation rate, the +5.3 pp logistics shift and the 2037 crossing year. The "AARP Study (2023)" effect in Section 5 could not be traced to a published source and should not be relied on.
+
 ---
 
 ## Table of Contents
